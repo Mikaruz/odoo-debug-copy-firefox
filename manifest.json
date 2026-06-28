@@ -1,0 +1,28 @@
+{
+  "manifest_version": 2,
+  "name": "Odoo Dev QuickCopy",
+  "version": "1.0.0",
+  "description": "Activa modo debug en Odoo y muestra un popup con botones para copiar información técnica de campos.",
+  "icons": {
+    "48": "icons/icon.svg"
+  },
+  "permissions": [
+    "<all_urls>",
+    "clipboardWrite",
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "odoo-dev-quickcopy@local",
+      "strict_min_version": "109.0"
+    }
+  }
+}
