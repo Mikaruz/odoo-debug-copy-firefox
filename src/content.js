@@ -400,7 +400,6 @@
       <header class="ozh-header">
         <div class="ozh-title">Info Técnica | ${escapeHtml(title)}</div>
         <div class="ozh-actions">
-          <button type="button" class="ozh-copy-all" title="Copiar todo">Copiar todo</button>
           <button type="button" class="ozh-close" title="Cerrar">×</button>
         </div>
       </header>
@@ -422,9 +421,6 @@
     });
 
     panel.querySelector(".ozh-close").addEventListener("click", closePanel);
-    panel.querySelector(".ozh-copy-all").addEventListener("click", () => {
-      copyToClipboard(orderedPairs.map((pair) => `${pair.label}: ${pair.value}`).join("\n"));
-    });
 
     document.documentElement.appendChild(panel);
     positionPanel(panel, clickPoint);

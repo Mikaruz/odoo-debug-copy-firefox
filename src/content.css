@@ -45,7 +45,6 @@
   flex: 0 0 auto !important;
 }
 
-.ozh-copy-all,
 .ozh-close,
 .ozh-row-copy,
 .ozh-native-copy {
@@ -65,7 +64,6 @@
   padding: 0 10px !important;
 }
 
-.ozh-copy-all:hover,
 .ozh-close:hover,
 .ozh-row-copy:hover,
 .ozh-native-copy:hover {
@@ -80,16 +78,22 @@
 
 .ozh-row {
   display: grid !important;
-  grid-template-columns: 96px minmax(0, 1fr) 28px !important;
+  grid-template-columns: 96px minmax(0, 1fr) 34px !important;
   gap: 8px !important;
   align-items: center !important;
-  padding: 4px 12px !important;
+  padding: 7px 12px !important;
+  min-height: 42px !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.065) !important;
 }
 
 .ozh-key {
+  display: flex !important;
+  align-items: center !important;
+  min-height: 30px !important;
+  margin: 0 !important;
   color: #a7a1b6 !important;
   font-size: 11px !important;
+  line-height: 1 !important;
   text-transform: uppercase !important;
   font-weight: 800 !important;
   letter-spacing: 0.02em !important;
@@ -98,24 +102,54 @@
 .ozh-value {
   display: flex !important;
   align-items: center !important;
-  min-height: 24px !important;
+  min-height: 30px !important;
   max-height: 126px !important;
+  margin: 0 !important;
   overflow: auto !important;
   border-radius: 6px !important;
   background: #0f0e1e !important;
   color: #f7f2ff !important;
   font-size: 12px !important;
   line-height: 1.4 !important;
-  padding: 4px 8px !important;
+  padding: 5px 8px !important;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace !important;
   white-space: pre-wrap !important;
   word-break: break-word !important;
 }
 
 .ozh-row-copy {
-  width: 34px !important;
+  width: 30px !important;
+  min-width: 30px !important;
+  height: 30px !important;
+  min-height: 30px !important;
   padding: 0 !important;
+  margin: 0 !important;
+  align-self: center !important;
+  justify-self: center !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 0 !important;
+  outline: 0 !important;
+  cursor: pointer !important;
+  color: #ffffff !important;
   background: #744866 !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+  line-height: 1 !important;
+  box-sizing: border-box !important;
+  appearance: none !important;
+}
+
+.ozh-row-copy svg,
+.ozh-row-copy i,
+.ozh-row-copy span {
+  display: block !important;
+  width: 15px !important;
+  height: 15px !important;
+  line-height: 15px !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
 .ozh-toast {
